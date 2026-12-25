@@ -10,7 +10,7 @@ FujiOS preserves the original operating system's normal RESET behavior and adds 
 
 | Project | What it does |
 | --- | --- |
-| FujiCart v1.0 | (https://github.com/moorejh28/FujiCart) Modified [A8PicoCart] (https://github.com/robinhedwards/A8PicoCart) firmware with a simple menu to launch supported CAR, ROM and XEX files from cartridge flash storage. |
+| FujiCart v1.0 | (https://github.com/moorejh28/FujiCart) Modified [A8PicoCart](https://github.com/robinhedwards/A8PicoCart) firmware with a simple menu to launch supported CAR, ROM and XEX files from cartridge flash storage. |
 | FujiFloppy v1.1 | (https://github.com/moorejh28/FujiFloppy) Modified FujiNet firmware that boots ATR disk images directly from an SD card using a simple selection menu. |
 | FujiOS v1.0 | Atari OS ROM patch that coordinates reset-to-menu and switching between the two devices. |
 
